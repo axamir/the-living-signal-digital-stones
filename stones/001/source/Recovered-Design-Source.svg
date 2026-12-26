@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1560" viewBox="0 0 1080 1560">
+<title>زندگی بین عجله و مکث است</title>
+<desc>A single gold-lit window beyond still snow at dusk.</desc>
+<defs>
+  <linearGradient id="sky" x2="0%" y2="100%" gradientUnits="objectBoundingBox"><stop stop-color="#1D1527"/><stop offset="1" stop-color="#443147"/></linearGradient>
+  <radialGradient id="warm"><stop stop-color="#F5CA7B" stop-opacity=".26"/><stop offset="1" stop-color="#F0B55D" stop-opacity="0"/></radialGradient>
+  <linearGradient id="light" x2="0%" y2="100%" gradientUnits="objectBoundingBox"><stop stop-color="#F7DDA1"/><stop offset="1" stop-color="#D58648"/></linearGradient>
+</defs>
+<rect width="1080" height="1560" fill="url(#sky)"/>
+<rect x="46" y="46" width="988" height="1468" rx="22" fill="none" stroke="#A68285" stroke-opacity=".4"/>
+<g fill="#F8EADA" text-anchor="middle" direction="rtl" style="font-family:Vazirmatn,'Geeza Pro','Noto Naskh Arabic',Tahoma,serif;font-weight:600">
+  <text x="540" y="360" font-size="89">زندگی بین</text>
+  <text x="540" y="486" font-size="89">عجله و مکث است</text>
+</g>
+<path d="M493 564H587" stroke="#E7B86F" stroke-width="2" stroke-linecap="round"/>
+<g fill="#F8EADA" opacity=".6">
+  <circle cx="198" cy="770" r="3"/><circle cx="342" cy="858" r="2.6"/><circle cx="270" cy="1002" r="3.5"/><circle cx="818" cy="793" r="3.1"/><circle cx="758" cy="904" r="2.9"/><circle cx="898" cy="961" r="2.3"/><circle cx="950" cy="854" r="2.1"/><circle cx="127" cy="912" r="2.4"/>
+</g>
+<path d="M48 1260 Q238 1158 431 1236 T1032 1214 V1478 Q1032 1512 998 1512 H82 Q48 1512 48 1478Z" fill="#574057"/>
+<path d="M48 1335 Q278 1266 468 1346 T1032 1315 V1478 Q1032 1512 998 1512 H82 Q48 1512 48 1478Z" fill="#675067"/>
+<ellipse cx="540" cy="1140" rx="249" ry="201" fill="url(#warm)"/>
+<path d="M404 1103L540 977L676 1103Z" fill="#241A2B"/>
+<path d="M411 1098L540 981L667 1098" fill="none" stroke="#B2A0AF" stroke-width="6" stroke-linecap="round"/>
+<rect x="426" y="1100" width="228" height="140" fill="#241A2B"/>
+<rect x="492" y="1120" width="96" height="82" rx="6" fill="url(#light)" stroke="#EED6AC" stroke-width="3"/>
+<path d="M540 1121V1201M493 1161H587" stroke="#69464B" stroke-width="4"/>
+<path d="M478 1205H602" stroke="#D5AD78" stroke-width="4" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,93 @@
+{
+  "case_id": "LS-OBS-2026-12-25-01",
+  "protocol_version": "1.0",
+  "reviewer": {
+    "name_or_pseudonym": null,
+    "relationship_or_conflict": null,
+    "review_independent_from_main_assistant": null,
+    "relationship_explanation": null
+  },
+  "review_date_utc": null,
+  "source_url_or_version_doi": null,
+  "target": {
+    "filename": null,
+    "bytes": null,
+    "sha256": null
+  },
+  "A_package_and_timestamp": {
+    "digest_verdict": null,
+    "manifest_result": null,
+    "negative_control": null,
+    "receipt_sha256": null,
+    "receipt_target_sha256": null,
+    "receipt_state": null,
+    "block_height": null,
+    "block_hash": null,
+    "block_header_utc": null,
+    "confirmation_depth": null,
+    "verification_method": null,
+    "command_raw_output": null,
+    "not_tested_reasons": null
+  },
+  "B_reproduction": {
+    "os": null,
+    "renderer": null,
+    "font_versions_and_hashes": null,
+    "image_decoder_version": null,
+    "commands_and_raw_output": null,
+    "replay_generation_method": null,
+    "replay_png_digest": null,
+    "replay_png_size": null,
+    "original_dimensions": null,
+    "replay_dimensions": null,
+    "png_byte_equal": null,
+    "exact_rgba_pixels": null,
+    "total_rgba_pixels": null,
+    "verdict": null,
+    "not_tested_reasons_and_environment_differences": null
+  },
+  "C_historical_claims": [
+    {
+      "claim_and_reference": null,
+      "evidence_accessed": null,
+      "verdict": null,
+      "minimal_dated_evidence_or_counterevidence": null,
+      "coverage_and_uncertainty": null,
+      "reason_if_not_testable": null
+    }
+  ],
+  "summary": {
+    "strongest_conclusion": null,
+    "unresolved_questions": null,
+    "correction_with_rationale": null,
+    "permission_for_public_inclusion": null,
+    "optional_sanitized_raw_output_reference_or_signature": null
+  },
+  "allowed_values": {
+    "A_digest": [
+      "exact_target",
+      "target_mismatch",
+      "not_tested"
+    ],
+    "A_receipt": [
+      "pending",
+      "block_reference_only",
+      "anchor_independently_verified",
+      "wrong_target",
+      "not_checked"
+    ],
+    "B": [
+      "exact_png_and_rgba",
+      "exact_png_bytes_rgba_not_tested",
+      "same_rgba_different_png_bytes",
+      "differing_rgba",
+      "differing_dimensions",
+      "not_tested"
+    ],
+    "C": [
+      "supported_by_supplied_record",
+      "contradicted_by_dated_evidence",
+      "not_independently_testable_from_public_files"
+    ]
+  }
+}

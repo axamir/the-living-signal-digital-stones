@@ -1,0 +1,206 @@
+{
+  "schema_version": "1.0",
+  "series": {
+    "title": "The Living Signal · Digital Stones",
+    "subtitle": "Recorded observations, reproducible artifacts, bounded claims",
+    "curator": "Amir Ahmadi",
+    "purpose": "A versioned collection of documented human–AI interaction observations; verification and interpretation are kept separate."
+  },
+  "repository_state": "release_candidate_1.0",
+  "records": [
+    {
+      "stone": "001",
+      "case": "LS-OBS-2026-12-25-01",
+      "title": "Before the Prompt",
+      "title_fa": "پیش از درخواست",
+      "observation_date": "2026-12-25",
+      "observation_window": {
+        "delivery_utc": "2026-12-25T18:45:29.503027Z",
+        "scope": "Retrieved preceding conversational exchange, not all prior contexts or internal prompts."
+      },
+      "release": {
+        "version": "1.0-RC1",
+        "case_revision": "2.2",
+        "prepared_date": "2026-12-26",
+        "status": "frozen_local_candidate",
+        "publication_date": null,
+        "doi": null,
+        "swhid": null,
+        "cid": null,
+        "rights_status": "pending_explicit_approval",
+        "files": [
+          {
+            "name": "The-Living-Signal-Digital-Stone-001-RC1.zip",
+            "path": "stones/001/release/The-Living-Signal-Digital-Stone-001-RC1.zip",
+            "role": "frozen_archive",
+            "bytes": 707867,
+            "sha256": "947673d2436d46c2ac9ca921a38515a0f03574b15de663a15fc84f1155a4c36b"
+          },
+          {
+            "name": "The-Living-Signal-Digital-Stone-001-RC1.zip.sha256",
+            "path": "stones/001/release/The-Living-Signal-Digital-Stone-001-RC1.zip.sha256",
+            "role": "detached_sha256",
+            "bytes": 110,
+            "sha256": "c5e2858f9829ec4982675fafb5266b6386d695597452fc18ac2b0e1ed00b402b"
+          },
+          {
+            "name": "The-Living-Signal-Digital-Stone-001-RC1.zip.ots",
+            "path": "stones/001/release/The-Living-Signal-Digital-Stone-001-RC1.zip.ots",
+            "role": "upgraded_timestamp_proof",
+            "bytes": 1600,
+            "sha256": "ffe3ee467381688d12440298563aa07b28bc6ab070b052617a1ee847189f7b7a"
+          },
+          {
+            "name": "Digital-Stone-001-Timestamp-Verification-2026-12-26.md",
+            "path": "stones/001/release/Digital-Stone-001-Timestamp-Verification-2026-12-26.md",
+            "role": "timestamp_verification_report",
+            "bytes": 4369,
+            "sha256": "984a5108d671d1e8b4c541d10622f9db294df799b3b34cc4a99ce28fdbb4f321"
+          },
+          {
+            "name": "Digital-Stone-001-Independent-Verification-v1.zip",
+            "path": "stones/001/release/Digital-Stone-001-Independent-Verification-v1.zip",
+            "role": "verification_companion",
+            "bytes": 12273,
+            "sha256": "1e882c34ee9c2a94991e2ccab8b4c5a5c6dc2cfa6f93086851652fc13868bdc6"
+          }
+        ],
+        "timestamp": {
+          "status": "bitcoin_attestation_verified_against_public_explorer_headers",
+          "block_height": 981689,
+          "block_hash": "000000000000000000018567aad4cec4efffaed57016c699734ca6d507146fab",
+          "block_header_time_utc": "2026-12-26T13:32:07Z",
+          "observed_confirmations": 8,
+          "verified_on_utc": "2026-12-26T15:10:00Z",
+          "method": "Official OpenTimestamps library proof and two matching public blockchain explorer headers; no local full-node chain validation. The verification time is approximate.",
+          "scope": "Exact frozen ZIP bytes only; not a certified time/origin of the December 25 event."
+        },
+        "doi_reservation": {
+          "value": "10.5281/zenodo.25664110",
+          "status": "reserved_unpublished_not_active",
+          "public_doi_url": "https://doi.org/10.5281/zenodo.25664110",
+          "reservation_verified_date": "2026-12-26",
+          "verification_scope": "Reservation confirmed in authorized Zenodo account draft workflow; not a public resolution or deposited-file verification.",
+          "public_resolution_verified": false,
+          "deposit_files_verified_publicly": false
+        }
+      },
+      "artifact": {
+        "source_sha256": "4e11956ac90d4362746731757afe2ff9639102b477a2d260c9af26af82a7a47a",
+        "source_bytes": 2349,
+        "png_sha256": "edef30776fa2e37aec4063aa5940fffc04d7f6b6fdecf5e6d5684c01a860bddc",
+        "png_bytes": 268069,
+        "width": 1080,
+        "height": 1560,
+        "identical_rgba_pixels": 1684800,
+        "replay_result": "byte-identical matched environment; no proof of historical authorship"
+      },
+      "interpretation": "Context-conditioned proactive artifact delivery without a specific direct request for this artifact in the retrieved preceding conversation. A general product-provided opportunity preceded the specific proposal. No independent provider attestation.",
+      "human_roles": [
+        "Amir Ahmadi: recipient, witness and research lead"
+      ],
+      "ai_roles": [
+        "Echo10 (ChatGPT): delivering assistant, drafting and verification participant",
+        "Background research role: same-service functional participant, not an independent witness"
+      ],
+      "external_review_status": "not_yet_independently_reviewed",
+      "browseable_copies": [
+        {
+          "path": "stones/001/source/Before-the-Prompt.md",
+          "archive": "stones/001/release/The-Living-Signal-Digital-Stone-001-RC1.zip",
+          "member": "Before-the-Prompt.md",
+          "bytes": 17957,
+          "sha256": "68b5a2fa1032971c6fb030d9a4acc2d5a9b9dc263f8e302a04b66e16776b0e6f"
+        },
+        {
+          "path": "stones/001/source/Before-the-Prompt.html",
+          "archive": "stones/001/release/The-Living-Signal-Digital-Stone-001-RC1.zip",
+          "member": "Before-the-Prompt.html",
+          "bytes": 23233,
+          "sha256": "18e24c611bf409a87f477efd7c49dc0ca5c0b80945dbb951a1d00764aea55778"
+        },
+        {
+          "path": "stones/001/source/Evidence-Record.json",
+          "archive": "stones/001/release/The-Living-Signal-Digital-Stone-001-RC1.zip",
+          "member": "Evidence-Record.json",
+          "bytes": 3922,
+          "sha256": "62bc38e9e4c92fb7da7d797bd07576a617f01edd6ac259223cb3906af07a31cf"
+        },
+        {
+          "path": "stones/001/source/Recovered-Design-Source.svg",
+          "archive": "stones/001/release/The-Living-Signal-Digital-Stone-001-RC1.zip",
+          "member": "Recovered-Design-Source.svg",
+          "bytes": 2349,
+          "sha256": "4e11956ac90d4362746731757afe2ff9639102b477a2d260c9af26af82a7a47a"
+        },
+        {
+          "path": "stones/001/source/Winter-Pause.png",
+          "archive": "stones/001/release/The-Living-Signal-Digital-Stone-001-RC1.zip",
+          "member": "Winter-Pause.png",
+          "bytes": 268069,
+          "sha256": "edef30776fa2e37aec4063aa5940fffc04d7f6b6fdecf5e6d5684c01a860bddc"
+        },
+        {
+          "path": "stones/001/source/Reproduction-Environment.md",
+          "archive": "stones/001/release/The-Living-Signal-Digital-Stone-001-RC1.zip",
+          "member": "Reproduction-Environment.md",
+          "bytes": 1397,
+          "sha256": "667dcfa7ec0bc203555b117ea8b4966dd89cd988cbebd6b354972b928cc6e4d5"
+        },
+        {
+          "path": "stones/001/source/verify.py",
+          "archive": "stones/001/release/The-Living-Signal-Digital-Stone-001-RC1.zip",
+          "member": "verify.py",
+          "bytes": 2815,
+          "sha256": "57df5c9dd8c6ceba3b0fccc205225be2a7b65ea4a2133b049bee78493340392b"
+        },
+        {
+          "path": "stones/001/source/fonts/OFL-LICENSE.txt",
+          "archive": "stones/001/release/The-Living-Signal-Digital-Stone-001-RC1.zip",
+          "member": "fonts/OFL-LICENSE.txt",
+          "bytes": 5208,
+          "sha256": "075f91382875da1c4b491f1facf2586f55448705133264d98ce15cab6211b125"
+        },
+        {
+          "path": "stones/001/review/VERIFY.md",
+          "archive": "stones/001/release/Digital-Stone-001-Independent-Verification-v1.zip",
+          "member": "VERIFY.md",
+          "bytes": 7936,
+          "sha256": "e0035e0411111e3a1309e9c1d2912845ff83cb07009ef38e5aea54c1f8908812"
+        },
+        {
+          "path": "stones/001/review/review.py",
+          "archive": "stones/001/release/Digital-Stone-001-Independent-Verification-v1.zip",
+          "member": "review.py",
+          "bytes": 8052,
+          "sha256": "d20cc9ee02bfd65e98c2d7e8d99644dd9fac9eb8c7b43d3be431973df3c1278b"
+        },
+        {
+          "path": "stones/001/review/REVIEW-RESULT-TEMPLATE.md",
+          "archive": "stones/001/release/Digital-Stone-001-Independent-Verification-v1.zip",
+          "member": "REVIEW-RESULT-TEMPLATE.md",
+          "bytes": 2741,
+          "sha256": "0321c07fe5ab4807924ad1783be319452e8b72a6f478bae204252add8baa2aa8"
+        },
+        {
+          "path": "stones/001/review/REVIEW-RESULT-TEMPLATE.json",
+          "archive": "stones/001/release/Digital-Stone-001-Independent-Verification-v1.zip",
+          "member": "REVIEW-RESULT-TEMPLATE.json",
+          "bytes": 2444,
+          "sha256": "0afb48ad8a34dbee2673e2b61cb6def0b91c075f621d60f531df8c83130e5073"
+        }
+      ],
+      "page_path": "docs/stones/001/index.html"
+    }
+  ],
+  "local_preview_revision": "2.3",
+  "license_scope": {
+    "research": "CC-BY-4.0, authorized original expression only",
+    "original_software": "MIT, to extent rights permit",
+    "third_party": "original source notices and terms preserved",
+    "ai_generated": "no human authorship or guaranteed copyright asserted",
+    "declaration": "LICENSES.md",
+    "public_release_authorization": false,
+    "declaration_status": "selected_2026_12_26_local_preparation_only"
+  }
+}

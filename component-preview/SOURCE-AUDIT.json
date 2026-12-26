@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-26",
+  "scope": "local v2.3",
+  "marketplace_labels": 5,
+  "exact_upstream_notices": 5,
+  "retained_exact_notice_gaps": 0,
+  "redistribution_authorization": "separate_review_and_explicit_publication_approval_pending",
+  "browser_packages": [
+    "class-variance-authority",
+    "clsx",
+    "framer-motion",
+    "lucide-react",
+    "motion",
+    "motion-dom",
+    "motion-utils",
+    "react",
+    "react-dom",
+    "scheduler",
+    "tailwind-merge"
+  ],
+  "lock_entries": 104,
+  "bundled_vendor_inputs": [
+    "src/vendor/bookshelf.tsx",
+    "src/vendor/chapter-scrubber.tsx",
+    "src/vendor/flexnative-tabs.tsx",
+    "src/vendor/stats-bento.tsx",
+    "src/vendor/image-gallery.tsx"
+  ],
+  "bundled_local_inputs": [
+    "src/local/evidence-display.tsx",
+    "src/local/hash-clipboard.tsx"
+  ],
+  "excluded_vendor_inputs": [
+    "meniscus.tsx",
+    "squish-switch.tsx",
+    "liquid-accordion.tsx",
+    "glass-folder.tsx",
+    "image-compare.tsx",
+    "copy-code.tsx"
+  ],
+  "independent_native_replacements": [
+    "responsive nav: static links and responsive CSS",
+    "language selector: native buttons aria-pressed",
+    "question register: native details/summary and project expand/collapse",
+    "release file sets: native details/summary and exact download links"
+  ]
+}

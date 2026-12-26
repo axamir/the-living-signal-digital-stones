@@ -1,0 +1,17 @@
+import {createRequire} from 'node:module';
+import {fileURLToPath} from 'node:url';
+import path from 'node:path';
+import {spawnSync} from 'node:child_process';
+import fs from 'node:fs';
+const here=path.dirname(fileURLToPath(import.meta.url));
+const deps=process.env.COMPONENT_DEPS||here;
+const require=createRequire(path.join(deps,'package.json'));
+const esbuild=require('esbuild');
+const out=path.resolve(here,'../docs/assets');
+const buildResult=await esbuild.build({metafile:true,entryPoints:[path.join(here,'src/main.tsx')],bundle:true,minify:true,jsx:'automatic',platform:'browser',target:['chrome109','safari16.4'],outfile:path.join(out,'components-v2.js'),nodePaths:[path.join(deps,'node_modules')],alias:{'@':path.join(here,'src')},define:{'process.env.NODE_ENV':'"production"'},legalComments:'eof'});
+if(process.env.COMPONENT_METAFILE)fs.writeFileSync(process.env.COMPONENT_METAFILE,JSON.stringify(buildResult.metafile,null,2));
+const cli=path.join(deps,'node_modules/@tailwindcss/cli/dist/index.mjs');
+const css=fs.readFileSync(path.join(here,'src/components.css'),'utf8').replaceAll('tailwindcss/theme.css',path.join(deps,'node_modules/tailwindcss/theme.css')).replaceAll('tailwindcss/utilities.css',path.join(deps,'node_modules/tailwindcss/utilities.css')).replace('./**/*.{ts,tsx}',path.join(here,'src/**/*.{ts,tsx}'));
+const input=path.join(deps,'component-build-input.css');fs.writeFileSync(input,css);
+const r=spawnSync(process.execPath,[cli,'-i',input,'-o',path.join(out,'components-v2.css'),'--minify'],{stdio:'inherit',cwd:deps});
+if(r.status!==0)process.exit(r.status??1);

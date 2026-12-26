@@ -1,0 +1,104 @@
+@import "tailwindcss/theme.css";
+@import "tailwindcss/utilities.css";
+@source "./**/*.{ts,tsx}";
+@custom-variant dark (&:where(.dark, .dark *));
+@theme { --color-background:#151512; --color-card:#211f1b; --color-primary:#d9bb7c; --color-primary-foreground:#19180f; --color-muted:#27241d; --color-muted-foreground:#c5bcab; --color-foreground:#f4eee2; --color-border:#51463a; --color-accent:#443823; --color-accent-foreground:#fff1d0; --color-ring:#d9bb7c; }
+.component-shell { position:relative; min-width:0; color:#f4eee2; }
+.component-shell svg{display:block;}
+.component-shell button, .component-shell [role=button], .component-shell [role=slider] { -webkit-tap-highlight-color: transparent; }
+.component-shell button:focus-visible, .component-shell a:focus-visible, .component-shell [tabindex]:focus-visible{outline:2px solid #f3ca7e;outline-offset:4px}
+.component-shell button{font:inherit;cursor:pointer}
+.component-shell button:disabled{cursor:default}
+.component-shell .min-h-screen{min-height:0}
+.component-shell .min-w-80{min-width:0}
+.component-shell .text-primary-foreground{color:#1b170d}
+.component-shell .text-primary-foreground\/60{color:#3d311b}
+.component-shell .text-muted-foreground{color:#c5bcab}
+.v2-panel{padding:clamp(1rem,2.8vw,2.5rem);border:1px solid #554630;border-radius:1.5rem;background:radial-gradient(ellipse at top right,#42331c66,transparent 60%),#1d1b17;box-shadow:0 24px 70px #0005;}
+.v2-kicker{letter-spacing:.17em;font-size:.75rem;text-transform:uppercase;color:#e2c38a;margin:0 0 1rem;font-weight:650}
+.v2-panel h3{margin:0 0 1rem;font-weight:500}
+.v2-shelf{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);align-items:center;gap:2rem;min-height:330px}
+.v2-books{min-width:0;background:linear-gradient(180deg,#171611,#201b12);border-bottom:6px solid #785d3d;border-radius:1rem 1rem .15rem .15rem;padding:.75rem;box-shadow:inset 0 0 40px #0007}
+.v2-books [role=listbox]{max-width:100%}
+.v2-panel p{line-height:1.65}
+.v2-compare{width:min(420px,100%);margin-inline:auto}
+.v2-gallery{margin-top:1.5rem}
+.v2-scrubber{display:grid;grid-template-columns:120px minmax(0,1fr);gap:1.5rem;align-items:center;margin-bottom:1.25rem}
+.v2-scrubber .v2-rail{padding:1rem;min-height:200px;display:flex;align-items:center;justify-content:center;}
+.v2-credits{margin-block:3rem 1rem;border-top:1px solid #4d402e;padding-top:1.25rem}
+.v2-credits ul{display:flex;flex-wrap:wrap;gap:.6rem 1.1rem;list-style:none;padding:0}
+.v2-credits a{font-size:.83rem;color:#dec08b;text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
+.v2-section{margin-block:clamp(2rem,5vw,5rem)}
+.v2-bento{margin-bottom:1rem}
+.v2-bento .grid{width:100%}
+body.v2-ready .hero h1{font-size:clamp(4rem,8vw,8rem);line-height:.89;letter-spacing:-.065em}
+body.v2-ready .hero-plate {border-radius:1.2rem;overflow:hidden;box-shadow:0 30px 75px #0008}
+body.v2-ready .hero-plate img{border-radius:.6rem}
+body.v2-ready .plate-index .archive-bento{margin-top:1rem}
+body.v2-ready .plate-index .archive-bento .plate{min-height:100px}
+body.v2-ready .plate-index .archive-bento .plate-featured{grid-row:auto;min-height:230px}
+body.v2-ready .plate-index .archive-bento .plate-featured img{max-height:250px;object-fit:contain}
+html[dir=rtl] .v2-scrubber .v2-rail,html[dir=rtl] .v2-compare{direction:ltr}
+@media(max-width:780px){
+ .v2-shelf{grid-template-columns:1fr;gap:1.25rem}
+ .v2-scrubber{grid-template-columns:95px minmax(0,1fr);gap:8px}
+ .v2-panel{border-radius:1rem}
+ body.v2-ready .hero h1{font-size:clamp(3.2rem,14vw,5rem)}
+}
+@media(max-width:360px){ .v2-scrubber{grid-template-columns:1fr}.v2-scrubber .v2-rail{min-height:0} }
+@media(prefers-reduced-motion:reduce){.component-shell *,.component-shell *::before,.component-shell *::after{animation-duration:0.001ms!important;scroll-behavior:auto!important;transition-duration:0.001ms!important}}
+/* Layout containment: 3D spines and offscreen rail previews must not expand document width. */
+.v2-books{overflow:hidden;contain:layout paint;}
+.v2-scrubber .v2-rail{position:relative;min-width:0}
+.v2-scrubber .v2-rail .w-\[260px\]{max-width:min(260px,calc(100vw - 55px));background:#272119;color:#f2e8d0}
+body.v2-ready .plate-index .archive-bento{grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:auto;gap:12px}
+body.v2-ready .plate-index .archive-bento .plate{display:flex;min-height:0;grid-column:auto;grid-row:auto;padding:18px;align-items:flex-start}
+body.v2-ready .plate-index .archive-bento .plate img{display:none}
+body.v2-ready .plate-index .archive-bento .plate-caption{padding:0;gap:8px}
+body.v2-ready .plate-index .archive-bento .plate-name{font-size:clamp(21px,2vw,30px)}
+body.v2-ready .plate-index .archive-bento .plate-desc{font-size:13px}
+body.v2-ready .plate-index .archive-bento .plate-date{display:none}
+body.v2-ready .plate-index .archive-bento .plate-cta{margin-top:5px}
+html[dir=rtl] .v2-scrubber .v2-rail{direction:ltr}
+@media(max-width:780px){
+ body.v2-ready .masthead-inner{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px}
+ body.v2-ready .masthead-inner .brand{min-width:0;flex:1 1 auto}
+ body.v2-ready .plate-index .archive-bento{grid-template-columns:1fr;gap:8px}
+ .v2-shelf{padding:14px}
+ .v2-books{padding:6px}
+ .v2-rail .absolute{max-width:calc(100vw - 48px)}
+}
+/* On narrow screens the scrubber's current chapter is supplied inline,
+   rather than overflowing an off-screen floating card. */
+@media(max-width:360px){
+ .v2-scrubber .v2-rail .w-\[260px\]{display:none!important}
+ .v2-scrubber .v2-rail{overflow:hidden}
+}
+@media(max-width:780px){
+}
+/* Flexnative tabs: the author primitive emits data-orientation, not data-horizontal. */
+.component-shell [data-slot=tabs]{display:flex;flex-direction:column;gap:1rem}
+.component-shell [data-slot=tabs-list]{padding:5px;border:1px solid #665239;border-radius:12px;background:#15130f;align-self:flex-start}
+.component-shell [data-slot=tabs-trigger]{padding:.65rem 1.1rem;border:1px solid transparent;border-radius:8px;color:#d2c7b1;font-weight:650}
+.component-shell [data-slot=tabs-trigger][data-state=active]{background:#d7b97a;color:#1d170d;border-color:#e1c58c}
+
+/* Only one question-register mode is shown at a time. Native source remains
+   accessible without the component bundle, or via intentional plain view. */
+
+
+/* Original native comparison and copy control, using only project tokens. */
+.evidence-display{border:1px solid #594a33;border-radius:18px;padding:8px;background:#262118;max-width:100%}
+.evidence-display-frame{position:relative;isolation:isolate;overflow:hidden;aspect-ratio:1080/1560;background:#231f1a;border-radius:12px}
+.evidence-display-frame img{display:block;position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.evidence-original{position:absolute;inset:0;pointer-events:none}
+.evidence-divider{position:absolute;inset-block:0;width:2px;background:#e7cc94;pointer-events:none;transform:translateX(-1px)}
+.evidence-grip{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:#d8b97b;color:#25180e;box-shadow:0 0 0 1px #f0d398,0 4px 14px #0008;font-size:20px;font-weight:bold;white-space:nowrap}
+.evidence-range{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;appearance:none;touch-action:pan-y}
+.evidence-display-frame:focus-within{outline:2px solid #e2c17e;outline-offset:4px}
+.evidence-controls{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 5px;justify-content:center}
+.evidence-controls button{appearance:none;border:1px solid #80643b;background:#30271b;color:#e5d5b6;padding:8px 12px;min-height:44px;border-radius:9px;cursor:pointer;font-size:13px}
+.evidence-controls button[aria-pressed=true]{background:#d9b97a;color:#20180c;border-color:#f0d398;font-weight:650}
+.evidence-instruction{font-size:12px;text-align:center;margin:.75rem .4rem .2rem}
+.evidence-copy{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:.65rem 0}
+.evidence-copy [role=status]{color:#e4cea0;overflow-wrap:anywhere}
+#copy-hash[hidden]{display:none!important}

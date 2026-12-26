@@ -1,0 +1,20 @@
+# License and attribution matrix
+
+**Release candidate 1.0 · scoped declaration selected by Amir Ahmadi, 26 December 2026.**
+
+This declaration is prepared locally for an authorized public release. It is not evidence that publication occurred, nor permission to release private files. Once the exact public release is separately authorized, the following licenses apply **only to original material for which the project has rights or rightsholder authorization, to the extent copyright exists**. No claim of human authorship or guaranteed copyright is made for AI-generated material. Facts, timestamps and hashes are not claimed as proprietary. No project-wide license overrides an embedded notice, third-party rights, consent or privacy obligations.
+
+| Path or content | Scope upon authorized release |
+|---|---|
+| `README*.md`, `CITATION.cff`, `registry.json`, `methodology/*.md`, Stone index/citation and original curated research records, reports and review documentation | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) on original, authorized expressive content only. Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode. |
+| `docs/index.html`, `docs/stones/001/index.html`, original editorial text and `docs/assets/{archive,method,stone-001,verification}.svg` | CC BY 4.0 for authorized original editorial content and graphics; original interface code as below. |
+| `verification/check_release.py`, project-original verification scripts in Stone source/review, `docs/script.js`, `docs/styles.css`, `component-preview/build.mjs`, `component-preview/src/local/` and original integration portions of `src/main.tsx`, `src/components.css` | [MIT](LICENSE-MIT.txt), project-original software portions only, subject to separately retained notices. |
+| `component-preview/src/vendor/`, associated gallery utilities, third-party-derived integration/utility portions and compiled `docs/assets/components-v2.*` | Respect source-specific component notices in the repository and dependency notices in the repository; the bundled result is not exclusively project MIT. [Complete Pages notices](THIRD-PARTY-NOTICES.txt). No nonregistry AGPL website code included. |
+| `docs/assets/*.ttf`, existing RC1 font materials and notices | Preserve [SIL OFL 1.1](assets/OFL-LICENSE.txt); no relicensing. |
+| `stones/001/release/`, exact `docs/downloads/`, preserved report/curated copies, recovered SVG, original/replay PNG and companion archive | Immutable historical evidence and exact copies. Apply CC BY 4.0 or MIT only to covered authorized original expression or code as scoped above; retain all existing embedded notices and other rights. No blanket license of the ZIP; no changes to historical bytes or new timestamp. Original AI-delivered artifact and replay are not represented as human-authored or guaranteed copyright works. Third-party rights and provider terms remain unaffected. |
+| Third-party references, product/service names, trademarks, provider software, other people's content | No license granted by this project. Attribution is not endorsement. |
+| Private logs, messages, interviews, credentials, administrative records | Not included, no permission granted. |
+
+For CC BY 4.0 reuse, credit Amir Ahmadi / The Living Signal as appropriate to the original material, identify Echo10 (ChatGPT) assistance where relevant, link the applicable license and source, and indicate changes. Do not imply endorsement. For MIT software reuse preserve the applicable copyright and permission notice. Existing source-specific notices take precedence over project attribution for third-party material. For the five retained component sources, exact upstream notices and original component links are preserved, and service-terms redistribution scope still requires review; this is not a blanket legal clearance.
+
+The series and Stone 001 are not an independent provider attestation or an independently reviewed finding. The reserved Zenodo DOI is not active and no publication date is asserted.

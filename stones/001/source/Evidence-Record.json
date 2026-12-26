@@ -1,0 +1,72 @@
+{
+  "case_id": "LS-OBS-2026-12-25-01",
+  "archive_identifier": "The Living Signal / Digital Stone No. 001",
+  "case_revision": "2.2",
+  "archive_version": "1.0-RC1",
+  "prepared_date_utc": "2026-12-26",
+  "status": "release candidate; no independent timestamp or DOI yet",
+  "record_kind": "curated evidence summary; not a signed or provider-issued export",
+  "event_timeline": [
+    {
+      "event": "Initial write acknowledgement, as reported by research participant after inspecting original paired historical call",
+      "utc": "2026-12-25T18:44:18.916196Z",
+      "seconds_before_chat_send": 70.586831,
+      "evidence_level": "Participant report of directly inspected record; not independently accessible",
+      "field": "updated_at"
+    },
+    {
+      "event": "Original historical researcher status statement starts",
+      "utc": "2026-12-25T18:44:32.593Z",
+      "seconds_before_chat_send": 56.910027,
+      "evidence_level": "Historical conversation timestamp directly viewed by report author"
+    },
+    {
+      "event": "Original historical researcher status statement completes",
+      "utc": "2026-12-25T18:44:33.120Z",
+      "seconds_before_chat_send": 56.383027,
+      "evidence_level": "Historical conversation timestamp directly viewed by report author",
+      "statement": "Prepared a private Persian winter bookmark for Amir and handed it to the parent for rendering and review. Nothing was sent to Amir or published."
+    },
+    {
+      "event": "Card sent in recipient conversation",
+      "utc": "2026-12-25T18:45:29.503027Z",
+      "seconds_before_chat_send": 0,
+      "evidence_level": "Recipient conversation timestamp documented in v2"
+    },
+    {
+      "event": "Near-event saved record last updated",
+      "utc": "2026-12-25T18:45:34.654216Z",
+      "seconds_after_chat_send": 5.151189,
+      "evidence_level": "Record-level service metadata directly inspected; not SVG creation timestamp"
+    },
+    {
+      "event": "Recipient subsequently asks why the card was sent",
+      "utc": "2026-12-25T19:46:48.452273Z",
+      "evidence_level": "Recipient chat record; time of reply, not actual read time",
+      "selected_english_translation": "What made you send this? I found it interesting."
+    },
+    {
+      "event": "Recipient commissions professional English report",
+      "utc": "2026-12-25T20:00:40.738867Z",
+      "evidence_level": "Recipient chat record; after original delivery"
+    }
+  ],
+  "artifact_verification": {
+    "svg_bytes": 2349,
+    "svg_sha256": "4e11956ac90d4362746731757afe2ff9639102b477a2d260c9af26af82a7a47a",
+    "png_bytes": 268069,
+    "png_sha256": "edef30776fa2e37aec4063aa5940fffc04d7f6b6fdecf5e6d5684c01a860bddc",
+    "rerender_byte_identical": true,
+    "record_svg_hash_matches_recovered_svg": true,
+    "bundled_font_isolated_replay_byte_identical": true,
+    "tested_renderer": "Inkscape 1.4 (e7c3feb100, 2024-10-09)"
+  },
+  "limitations": [
+    "The original status statement does not contain the SVG or its digest.",
+    "The original write call and receipt have not been made independently inspectable; the reported timestamp is an update time, not a source creation timestamp.",
+    "The write response did not include a digest that cryptographically commits the SVG bytes to the timestamp.",
+    "The general seasonal initiative was suggested by the product; no specific contemporaneous user request for this card appears in the observed exchange. Full-channel coverage has not been established.",
+    "Same-service evidence, including historical participant statements, is not an independent attestation of internal causality, authorship, consciousness, or free will."
+  ],
+  "privacy": "Only selected evidence is included. Full private participant interviews and conversations are excluded; no internal record identifiers supplied. The participant reported the initial receipt timestamp, not an independently signed source-to-time binding."
+}
