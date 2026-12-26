@@ -1,20 +1,32 @@
 cff-version: 1.2.0
-message: "Release candidate metadata; reserved DOI 10.5281/zenodo.25664110 is unpublished and not yet active. No active DOI or publication date asserted."
+message: "Cite the publicly verified Zenodo report version 1.0-RC1 using DOI 10.5281/zenodo.25664110. The preserved evidence bytes have not changed."
 title: "Before the Prompt: An AI Assistant's Account of Acting Before Being Asked"
 type: dataset
 version: 1.0-RC1
+date-released: 2026-12-26
+doi: "10.5281/zenodo.25664110"
 authors:
   - family-names: Ahmadi
     given-names: Amir
+    orcid: "https://orcid.org/0009-0000-0614-6869"
 abstract: "Curated case evidence and technical reproduction materials for Stone 001 (LS-OBS-2026-12-25-01). Echo10 (ChatGPT) participated in delivery, drafting and verification; no independent human authorship is asserted for the AI role."
 identifiers:
   - type: doi
     value: "10.5281/zenodo.25664110"
-    description: "Reserved Zenodo DOI for the unpublished Stone 001 draft; not yet active or verified in public resolution."
+    description: "Active exact-version DOI, publicly verified 26 December 2026."
+  - type: doi
+    value: "10.5281/zenodo.25664109"
+    description: "Concept DOI for all Stone 001 versions, publicly verified 26 December 2026."
 preferred-citation:
   type: report
   title: "Before the Prompt: An AI Assistant's Account of Acting Before Being Asked (The Living Signal — Digital Stone No. 001)"
   authors:
     - family-names: Ahmadi
       given-names: Amir
-  notes: "Prepared 26 December 2026; frozen RC1; Zenodo deposit unpublished. Reserved DOI 10.5281/zenodo.25664110 (not active); no publication date asserted."
+      orcid: "https://orcid.org/0009-0000-0614-6869"
+  year: 2026
+  institution:
+    name: Zenodo
+  doi: "10.5281/zenodo.25664110"
+  version: 1.0-RC1
+  notes: "Published 26 December 2026; frozen RC1. Exact five public files downloaded and SHA-256 verified. Not peer reviewed."

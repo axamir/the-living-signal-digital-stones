@@ -6,7 +6,7 @@
     "curator": "Amir Ahmadi",
     "purpose": "A versioned collection of documented human–AI interaction observations; verification and interpretation are kept separate."
   },
-  "repository_state": "release_candidate_1.0",
+  "repository_state": "public_archive_1.0",
   "records": [
     {
       "stone": "001",
@@ -22,12 +22,12 @@
         "version": "1.0-RC1",
         "case_revision": "2.2",
         "prepared_date": "2026-12-26",
-        "status": "frozen_local_candidate",
-        "publication_date": null,
-        "doi": null,
+        "status": "published",
+        "publication_date": "2026-12-26",
+        "doi": "10.5281/zenodo.25664110",
         "swhid": null,
         "cid": null,
-        "rights_status": "pending_explicit_approval",
+        "rights_status": "scoped_public_release_authorized",
         "files": [
           {
             "name": "The-Living-Signal-Digital-Stone-001-RC1.zip",
@@ -77,12 +77,24 @@
         },
         "doi_reservation": {
           "value": "10.5281/zenodo.25664110",
-          "status": "reserved_unpublished_not_active",
+          "status": "activated_on_publication",
           "public_doi_url": "https://doi.org/10.5281/zenodo.25664110",
           "reservation_verified_date": "2026-12-26",
-          "verification_scope": "Reservation confirmed in authorized Zenodo account draft workflow; not a public resolution or deposited-file verification.",
-          "public_resolution_verified": false,
-          "deposit_files_verified_publicly": false
+          "verification_scope": "Reservation confirmed on 26 December 2026; subsequently published. Public exact-version and concept DOI resolved HTTP 200; all five public files downloaded without sign-in and matched pinned SHA-256.",
+          "public_resolution_verified": true,
+          "deposit_files_verified_publicly": true
+        },
+        "zenodo_public_deposit": {
+          "record_id": 25664110,
+          "record_url": "https://zenodo.org/records/25664110",
+          "exact_version_doi": "10.5281/zenodo.25664110",
+          "concept_doi": "10.5281/zenodo.25664109",
+          "concept_doi_url": "https://doi.org/10.5281/zenodo.25664109",
+          "record_created_at_utc": "2026-12-26T19:59:07.162988Z",
+          "verified_date_utc": "2026-12-26",
+          "verified_public_file_count": 5,
+          "verified_public_total_bytes": 726219,
+          "verification_scope": "Project-run public API and unauthenticated retrieval; exact file sizes and SHA-256 matched; both DOI resolvers returned HTTP 200. Not independent peer review."
         }
       },
       "artifact": {

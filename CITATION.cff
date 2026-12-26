@@ -1,10 +1,11 @@
 cff-version: 1.2.0
-message: "Release candidate 1.0 series citation metadata. Stone 001 has reserved DOI 10.5281/zenodo.25664110 (not yet active); this is not a DOI of the series. Cite a verified public version only after actual publication."
+message: "Series catalog citation metadata. Stone 001 is published in Zenodo as 1.0-RC1, DOI 10.5281/zenodo.25664110. This DOI belongs to Stone 001, not the series; cite stones/001/CITATION.cff for the exact release."
 title: "The Living Signal: Digital Stones"
 type: dataset
 authors:
   - family-names: Ahmadi
     given-names: Amir
+    orcid: "https://orcid.org/0009-0000-0614-6869"
 abstract: "A versioned collection of documented human–AI interaction observations, curated evidence, and reproducibility materials."
 keywords:
   - human-AI interaction

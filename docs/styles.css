@@ -282,7 +282,10 @@ html[lang=fa] .plate-cta{font-size:17px}
   *,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}
 }
 
-/* DOI reservation is metadata, not a publication badge. */
+/* Active DOI links identify the verified public deposit, not independent validation. */
+/* Two confirmed dates must fit inside the narrow RTL ledger. */
+@media(max-width:420px){.hero-copy{min-width:0}.hero-ledger{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr) minmax(0,1.15fr)}.hero-ledger>div{min-width:0}.hero-ledger .date{font-size:clamp(15px,4.2vw,18px)!important;white-space:nowrap}}
+.reserved-doi strong a,.reserved-doi-value a{color:inherit;text-decoration:underline;text-underline-offset:.2em}.reserved-doi strong a:focus-visible,.reserved-doi-value a:focus-visible{outline:2px solid currentColor;outline-offset:3px;border-radius:2px}
 .reserved-doi{margin-top:18px;padding:14px 16px;border:1px solid #6b5434;border-radius:12px;background:#4c391f33;display:grid;gap:6px;min-width:0}.reserved-doi strong,.reserved-doi-value{font-family:ui-monospace,SFMono-Regular,Consolas,monospace!important;font-size:clamp(13px,2vw,17px)!important;color:#e6c98f;overflow-wrap:anywhere;word-break:break-word}.reserved-doi p{font-size:12px;margin:0;color:#c8c0ad}.reserved-doi .label{font-size:10px;line-height:1.4}.identifier-grid>div{min-width:0}
 
 /* Original v2.3 native controls. Native HTML links, buttons and disclosures

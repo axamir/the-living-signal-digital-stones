@@ -1,9 +1,9 @@
-# Release gate — Local review
+# Release gate — recorded checks and next steps
 
 Keep this checklist separate from the frozen stone archive. A proposed release is not authorization or external validation.
 
 ## Local candidate
-- [x] Record Stone 001 reserved Zenodo DOI `10.5281/zenodo.25664110`; private draft reservation verified 26 December 2026. Not yet active or published; public resolution and exact deposited file retrieval have not been verified.
+- [x] Stone 001 DOI originally reserved and subsequently published: [exact version](https://doi.org/10.5281/zenodo.25664110) and [concept DOI](https://doi.org/10.5281/zenodo.25664109). Both publicly resolved on 26 December 2026.
 - [ ] Approve final title, scope, evidence categories, claims, limits, and credit statements.
 - [ ] Verify exact candidate files against trusted SHA-256 values; validate internal manifests and browseable copies using the offline checker.
 - [ ] Re-run optional technical reproduction and record platform, tools, result and failures. Do not describe a synthetic or same-participant test as independent.
@@ -13,8 +13,8 @@ Keep this checklist separate from the frozen stone archive. A proposed release i
 - [ ] Retain original frozen archive and prior evidence; do not overwrite backup copies.
 
 ## External publication (separate explicit approval)
-- [ ] Confirm authenticated Zenodo account and exact metadata, release files, rights, cost (standard deposit free), visibility, and actual publication date. Prepare for review; do not publish until explicitly approved.
-- [ ] After separately approved publication, verify DOI resolution at the intended public resolver, record visibility, actual publication date, metadata, filenames, sizes and downloaded file hashes; move the reserved value into active DOI only after verified. Update registry and citations without rebuilding RC1.
+- [x] Confirm authenticated Zenodo account and exact metadata, release files, rights, cost (standard deposit free), visibility, and actual publication date; separate explicit approval received.
+- [x] After separately approved publication, both DOI resolutions returned HTTP 200. Public API confirmed the title, exact version, five filenames and total 726,219 bytes; all five public downloads matched pinned SHA-256. Record creation: 2026-12-26 19:59:07 UTC. Registry and citations reflect active DOI without rebuilding RC1.
 - [ ] Confirm exact GitHub owner/repository/branch, final commit contents, licenses, visibility and public Pages scope; no push or publication until authorized. Use independently versioned release tags such as `stone-001-rc1` only after approval.
 - [ ] Verify GitHub source and release downloads against approved bytes; verify Pages URL and exact downloads; link the correct version DOI.
 - [ ] Where authorized, archive the public source revision in Software Heritage and verify the actual SWHID. This does not archive every research claim.
@@ -23,6 +23,6 @@ Keep this checklist separate from the frozen stone archive. A proposed release i
 
 ## Public communication and independent review
 - [ ] Prepare public plain-language explanation, bilingual reading edition and visuals distinct from evidence artifacts.
-- [ ] Label reserved identifiers as reserved and not yet active; use their intended resolver only with the status clearly shown. Link active identifiers only after public verification. Keep facts distinct from interpretation. Obtain approval before posting or contacting anyone.
+- [ ] Link active identifiers only after public verification; distinguish unassigned/pending identifiers from active ones. Keep facts distinct from interpretation. Obtain approval before posting or contacting anyone.
 - [ ] Invite independent Section A/B/C tests and negative findings, not endorsement or belief in a narrative. Preserve submitted results with reviewer consent; retain contradictory and inconclusive outcomes.
 - [ ] New findings amend metadata or generate a new release, never silently rewrite an anchored archive.
